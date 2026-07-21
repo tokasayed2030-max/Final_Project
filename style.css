@@ -1,0 +1,377 @@
+/* reset & base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #faf9fc;
+  color: #1e1a2b;
+  scroll-behavior: smooth;
+}
+
+/* utility */
+section {
+  scroll-margin-top: 80px;
+}
+
+.text-primary-custom {
+  color: #6c4ce0;
+}
+
+.bg-primary-custom {
+  background: #6c4ce0;
+}
+
+.bg-light-custom {
+  background: #f5f2fc;
+}
+
+/* header & nav */
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #2d2a3e;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #6c4ce0;
+}
+
+/* hero */
+.hero {
+  background: linear-gradient(145deg, #f2edff 0%, #e7e0fc 100%);
+  padding: 4rem 0 3rem;
+  border-bottom: 1px solid rgba(108, 76, 224, 0.15);
+}
+
+.hero h1 {
+  font-weight: 800;
+  color: #1e1a2b;
+  letter-spacing: -1px;
+}
+
+.hero .btn-primary {
+  background: #6c4ce0;
+  border: none;
+  padding: 0.7rem 2rem;
+  border-radius: 60px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.hero .btn-primary:hover {
+  background: #5336c4;
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px -8px rgba(108, 76, 224, 0.4);
+}
+
+/* sections title */
+.section-title {
+  font-weight: 700;
+  color: #1e1a2b;
+  margin-bottom: 1.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 50px;
+  height: 4px;
+  background: #6c4ce0;
+  border-radius: 8px;
+}
+
+/* about cards */
+.feature-card {
+  background: white;
+  border-radius: 24px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(108, 76, 224, 0.08);
+  transition: box-shadow 0.25s, transform 0.2s;
+  height: 100%;
+}
+
+.feature-card:hover {
+  box-shadow: 0 16px 40px rgba(108, 76, 224, 0.08);
+  transform: translateY(-2px);
+}
+
+.feature-card i {
+  color: #6c4ce0;
+}
+
+/* roadmap */
+.roadmap-step {
+  background: white;
+  border-radius: 24px;
+  padding: 1.8rem;
+  border-left: 4px solid #6c4ce0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(108, 76, 224, 0.08);
+  height: 100%;
+  transition: box-shadow 0.25s;
+}
+
+.roadmap-step:hover {
+  box-shadow: 0 16px 40px rgba(108, 76, 224, 0.08);
+}
+
+.step-icon {
+  background: #6c4ce0;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+.step-icon i {
+  font-size: 1.5rem;
+}
+
+/* course cards */
+.course-card {
+  background: white;
+  border-radius: 28px;
+  padding: 1.8rem 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.02);
+  transition: all 0.25s ease;
+  height: 100%;
+}
+
+.course-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -8px rgba(108, 76, 224, 0.12);
+  border-color: rgba(108, 76, 224, 0.2);
+}
+
+/* badges */
+.badge-status {
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+  border-radius: 60px;
+  font-size: 0.8rem;
+  letter-spacing: 0.3px;
+}
+
+.badge-open {
+  background: #d4edda;
+  color: #0e6b3e;
+}
+
+.badge-coming {
+  background: #fff3cd;
+  color: #8a6d0e;
+}
+
+.badge-closed {
+  background: #f8d7da;
+  color: #9e2f3c;
+}
+
+.badge-soon {
+  background: #d1e7ff;
+  color: #0a58ca;
+}
+
+/* signup form */
+.signup-form {
+  background: white;
+  border-radius: 40px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 12px 40px rgba(108, 76, 224, 0.06);
+  border: 1px solid rgba(108, 76, 224, 0.08);
+}
+
+.signup-form .form-control {
+  border-radius: 60px;
+  padding: 0.7rem 1.5rem;
+  border: 1px solid #e2ddf0;
+}
+
+.signup-form .form-control:focus {
+  border-color: #6c4ce0;
+  box-shadow: 0 0 0 3px rgba(108, 76, 224, 0.15);
+}
+
+.signup-form .btn-primary {
+  background: #6c4ce0;
+  border: none;
+  border-radius: 60px;
+  padding: 0.7rem 2.5rem;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.signup-form .btn-primary:hover {
+  background: #5336c4;
+  transform: scale(1.02);
+}
+
+/* FAQ */
+.faq-item {
+  background: white;
+  border-radius: 24px;
+  padding: 0.5rem 1.8rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(108, 76, 224, 0.08);
+}
+
+.faq-item details {
+  border-bottom: 1px solid #ece8f5;
+  padding: 0.8rem 0;
+}
+
+.faq-item details:last-of-type {
+  border-bottom: none;
+}
+
+.faq-item summary {
+  font-weight: 600;
+  color: #1e1a2b;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '\F282';
+  font-family: 'bootstrap-icons';
+  font-size: 1.3rem;
+  color: #6c4ce0;
+  transition: transform 0.25s;
+}
+
+.faq-item details[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.faq-item details p {
+  padding-top: 0.8rem;
+  color: #3d3652;
+}
+
+/* footer */
+.footer {
+  background: #1e1a2b;
+  color: #cbc6df;
+  padding: 3rem 0 2rem;
+  border-radius: 40px 40px 0 0;
+}
+
+.footer a {
+  color: #cbc6df;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer a:hover {
+  color: white;
+}
+
+.footer .btn-primary {
+  background: #6c4ce0;
+  border: none;
+  border-radius: 0 60px 60px 0;
+}
+
+.footer .btn-primary:hover {
+  background: #5336c4;
+}
+
+.footer .form-control {
+  border-radius: 60px 0 0 60px;
+}
+
+/* mobile drawer */
+.mobile-drawer {
+  display: none;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+  margin-top: 0.5rem;
+}
+
+.mobile-drawer.show {
+  display: block;
+}
+
+/*  hamburger toggle  */
+#menuToggle {
+  display: none;
+}
+
+.hamburger-icon {
+  font-size: 2rem;
+  cursor: pointer;
+  color: #1e1a2b;
+  transition: 0.2s;
+}
+
+.hamburger-icon:hover {
+  color: #6c4ce0;
+}
+
+.hamburger-icon i {
+  transition: transform 0.25s;
+}
+
+#menuToggle:checked ~ .mobile-drawer {
+  display: block;
+}
+
+#menuToggle:checked + .hamburger-icon i {
+  transform: rotate(90deg);
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .desktop-menu {
+    display: none !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .mobile-drawer {
+    display: none !important;
+  }
+  
+  .hamburger-icon {
+    display: none !important;
+  }
+}
